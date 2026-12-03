@@ -1,0 +1,5 @@
+Model,Senzitivnost,Specifičnost,Preciznost,F1,Tačnost
+Jednostavna CNN,0.736,0.803,0.521,0.61,0.788
+ResNet-50,0.698,0.853,0.58,0.634,0.818
+DenseNet-121,0.778,0.812,0.546,0.642,0.804
+EfficientNet-B0,0.788,0.811,0.548,0.646,0.806

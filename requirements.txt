@@ -1,0 +1,13 @@
+# PyTorch (torch, torchvision) se instalira POSEBNO, sa CUDA podrškom - vidi UPUTSTVO.md, korak 3.
+jupyter
+numpy
+pandas
+scikit-learn
+matplotlib
+tqdm
+opencv-python-headless
+pillow
+pydicom>=2.4
+pylibjpeg
+pylibjpeg-libjpeg
+streamlit>=1.40

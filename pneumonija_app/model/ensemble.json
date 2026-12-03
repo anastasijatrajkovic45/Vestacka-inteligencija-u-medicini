@@ -1,0 +1,40 @@
+{
+  "models": [
+    "resnet50",
+    "densenet121",
+    "efficientnet_b0"
+  ],
+  "display_name": "Ansambl: ResNet-50, DenseNet-121 i EfficientNet-B0",
+  "model_names": {
+    "resnet50": "ResNet-50",
+    "densenet121": "DenseNet-121",
+    "efficientnet_b0": "EfficientNet-B0"
+  },
+  "gradcam_model": "efficientnet_b0",
+  "threshold": 0.43873223662376404,
+  "uncertain_margin": 0.1,
+  "img_size": 224,
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "test_metrics": {
+    "AUC": 0.8900712237165467,
+    "Senzitivnost": 0.7982261640798226,
+    "Specifičnost": 0.8016768784263141,
+    "Preciznost": 0.5393258426966292,
+    "F1": 0.6437192668752793
+  },
+  "gray_zone": {
+    "udeo": 0.11091681239070697,
+    "senzitivnost_van_zone": 0.8469387755102041,
+    "specificnost_van_zone": 0.8331531531531532
+  },
+  "dataset": "RSNA Pneumonia Detection Challenge"
+}

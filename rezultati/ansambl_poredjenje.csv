@@ -1,0 +1,3 @@
+Model,AUC,Prag,Senzitivnost,Specifičnost,Lažni alarmi (FP),Propuštene (FN)
+DenseNet-121,0.883,0.459,0.807,0.792,646,174
+Ansambl (3 modela),0.89,0.439,0.798,0.802,615,182

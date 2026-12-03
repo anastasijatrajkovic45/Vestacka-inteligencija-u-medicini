@@ -1,0 +1,25 @@
+{
+  "model_name": "densenet121",
+  "display_name": "DenseNet-121",
+  "threshold": 0.45919737219810486,
+  "img_size": 224,
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "val_auc": 0.8835832586727264,
+  "test_metrics": {
+    "AUC": 0.883,
+    "Senzitivnost": 0.807,
+    "Specifičnost": 0.792,
+    "Preciznost": 0.53,
+    "F1": 0.64
+  },
+  "dataset": "RSNA Pneumonia Detection Challenge"
+}

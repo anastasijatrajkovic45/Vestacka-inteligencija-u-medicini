@@ -1,0 +1,11 @@
+fajl,patientId,pneumonija,klasa
+primer_01.dcm,9c0012d7-2360-442b-9eeb-19eb2edf3320,NE,No Lung Opacity / Not Normal
+primer_02.dcm,c23ecec2-d791-42fa-8abf-cb4c447f9c21,DA,Lung Opacity
+primer_03.dcm,81a51c71-28ab-4a62-bb1b-458117d8234c,DA,Lung Opacity
+primer_04.dcm,b353a850-9c2b-452b-9610-21e27b01d4fa,DA,Lung Opacity
+primer_05.dcm,2e04a49d-3aac-4245-be51-8e96ce679a0c,DA,Lung Opacity
+primer_06.dcm,0f68958e-1720-4511-a9c2-b1d217d92243,NE,Normal
+primer_07.dcm,848a75c0-f225-406c-ace5-4c8589cc2368,DA,Lung Opacity
+primer_08.dcm,d97540c3-f0db-4954-b2ad-3772cdcf625c,NE,No Lung Opacity / Not Normal
+primer_09.dcm,3ac3f8a3-21a8-4baa-a6f5-3ce889947dd7,NE,No Lung Opacity / Not Normal
+primer_10.dcm,d25a1e76-56a1-48b4-bc66-6b112f42a200,NE,Normal
